@@ -1,0 +1,18 @@
+{
+  "name": "Diapasão · Afinador & Metrônomo",
+  "short_name": "Diapasão",
+  "description": "Afinador cromático e metrônomo para violão e guitarra, com afinações abertas, presets e modo offline.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#181311",
+  "theme_color": "#181311",
+  "categories": ["music", "utilities", "education"],
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
